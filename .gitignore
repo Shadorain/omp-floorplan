@@ -1,0 +1,4 @@
+node_modules/
+.remote-bun.lock.d/
+.artifacts/
+/floorplan/
